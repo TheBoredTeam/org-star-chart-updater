@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repository": "TheBoredTeam/boring.notch",
-  "generatedAt": "2026-12-10T17:58:44.596Z",
+  "generatedAt": "2026-12-11T19:21:22.088Z",
   "points": [
     {
       "date": "2024-08-02",
@@ -3445,7 +3445,11 @@
     },
     {
       "date": "2026-12-10",
-      "stars": 11575
+      "stars": 11578
+    },
+    {
+      "date": "2026-12-11",
+      "stars": 11584
     }
   ]
 }
